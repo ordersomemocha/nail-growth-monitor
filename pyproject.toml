@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nail-growth-monitor"
+version = "0.1.0"
+description = "An Agent Skill and small CLI for estimating nail growth speed from periodic photos."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "nail-growth-monitor contributors" }]
+keywords = ["agent-skill", "nail-growth", "health-tracking", "image-measurement"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering :: Image Processing",
+]
+
+[project.scripts]
+nail-growth = "nail_growth.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ordersomemocha/nail-growth-monitor"
+Repository = "https://github.com/ordersomemocha/nail-growth-monitor"
+Issues = "https://github.com/ordersomemocha/nail-growth-monitor/issues"
+
+[tool.setuptools]
+packages = ["nail_growth"]
