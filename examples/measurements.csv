@@ -1,0 +1,10 @@
+date,nail_id,nail_type,length_mm,method,trimmed,note
+2026-11-01,left-thumb,finger,11.2,edge,false,baseline
+2026-11-08,left-thumb,finger,12.0,edge,false,
+2026-11-15,left-thumb,finger,12.8,edge,false,
+2026-11-22,left-thumb,finger,13.6,edge,false,
+2026-11-29,left-thumb,finger,14.4,edge,false,
+2026-11-01,right-big-toe,toe,3.0,mark,false,mark placed near cuticle
+2026-11-15,right-big-toe,toe,3.8,mark,false,
+2026-11-29,right-big-toe,toe,4.6,mark,false,
+2026-12-13,right-big-toe,toe,5.4,mark,false,
